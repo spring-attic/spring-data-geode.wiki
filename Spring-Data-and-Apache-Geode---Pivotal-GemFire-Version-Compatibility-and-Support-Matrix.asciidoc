@@ -11,9 +11,9 @@ In addition to answering this question, among many others, this document will al
 * The effects of **Release Cadence**
 * Release Frequency's effects on **Compatibility**
 * The difference between **Compatibility** and **Support**
-* The importance of **Version Numbers** and their relationships to both Upstream and Downstream dependencies relative to _Spring Data_
+* The importance of version numbers and their relationships to both **Upstream & Downstream Dependencies** relative to _Spring Data_
 
-Please post question on https://stackoverflow.com/questions/tagged/spring-data-gemfire[StackOverflow] for any information you believe is missing or ambiguous.
+Please post questions on https://stackoverflow.com/questions/tagged/spring-data-gemfire[StackOverflow] for any information you believe is missing or ambiguous.
 
 > **DISCLAIMER**: _This document is a Work-In-Process (WIP) and currently under review.  This document also does NOT represent a legally binding contract between you, your company and https://pivotal.io/[Pivotal Software, Inc.] / https://www.vmware.com/[VMWare, Inc.]  The statements are also subject to change at anytime._
 
@@ -22,4 +22,49 @@ Please post question on https://stackoverflow.com/questions/tagged/spring-data-g
 [[versioning]]
 = Versioning
 
-...
+The following section describes how Spring Data modules and Apache Geode / Pivotal GemFire versions are determined.
+
+[[versioning-spring-data]]
+== Spring Data Versions
+
+_Spring Data_ uses _**symbolic versions**_ in addition to closely following https://semver.org/[semantic versioning].
+
+_Spring Data_ (SD) progresses in a series of https://github.com/spring-projects/spring-data-commons/wiki#release-trains["Release Trains"].  Each SD Release Train is "symbolically" named after a https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=famous%20computer%20scientists[notorious computer scientist] (e.g. ..., _Lovelace_, _Moore_, _Neumann_, ...)
+
+However, the SD Release Train naming conventions are much more than a fancy name.  The SD Release Train encompasses a set of https://spring.io/projects/spring-data[_Spring Data_ Modules] (see "**Main modules**") that are all based on a "common", core codebase rooted in https://github.com/spring-projects/spring-data-commons#spring-data-commons--[_Spring Data Commons_], and higher up still, the core https://spring.io/projects/spring-framework[_Spring Framework_] itself.  These SD _Modules_ all release together in harmony and are tested to ensure they all work together in tandem when a user depends on the "symbolic" name in his/her _Spring_ application dependencies.  This is very important since, after all, it is not uncommon for users to be using multiple SD _Modules_ (e.g. Apache Geode with JDBC or JPA, i.e. with a RDBMS) together in a single _Spring_ application.  Clearly, it would be problematic if SD JDBC and SD for Apache Geode depended on and used different versions of _Spring Data Commons_ or the core _Spring Framework_!
+
+In addition to these "upstream" dependencies, there are also "downstream" dependencies from _Spring Data_, which can have consequences as well, and we will cover this concern in a <<upstream-downstream-dependencies,later section>>.
+
+.Example Spring Data BOM dependency declaration in Spring application Maven POM
+----
+<dependencyManagement>
+  <dependency>
+    <groupId>org.springframework.data</groupId>
+    <artifactId>spring-data-releasetrain</artifactId>
+    <version>Moore-SR4</version>
+    <scope>import</scope>
+    <type>pom</type>
+  <dependency>
+</dependencyManagement>
+
+<dependencies>
+  <dependency>
+    <groupId>org.springframework.data</groupId>
+    <artifactId>spring-data-jdbc</artifactId>
+  </dependency>
+  <dependency>
+    <groupId>org.springframework.data</groupId>
+    <artifactId>spring-data-geode</artifactId>
+  </dependency>
+</dependencies>
+----
+
+> TIP: See _Spring Boot's_ Dependency BOM for example, https://github.com/spring-projects/spring-boot/blob/v2.2.4.RELEASE/spring-boot-project/spring-boot-dependencies/pom.xml#L2976-L2982[here] and https://github.com/spring-projects/spring-boot/blob/v2.2.4.RELEASE/spring-boot-project/spring-boot-dependencies/pom.xml#L191[here].  This is also why using Spring Boot to manage your Spring application dependencies, not just _Spring Data_, is generally a good idea!
+
+This example highlights that when you declare a `<dependencyManagement>` section and import the _Spring Data_ Maven BOM, you don't need to know the versions of the individual SD _Modules_ (e.g. JDBC, and Geode) that your Spring application is using.  This is helpful because the individual SD _Modules (i.e. again, JDBC and Geode) could be at different `major.minor.patch` versions within the SD Release Train.  And, in this case, they are!  As further evidence, see https://github.com/spring-projects/spring-data-build/blob/2.2.4.RELEASE/bom/pom.xml#L5-L7[here], then https://github.com/spring-projects/spring-data-build/blob/2.2.4.RELEASE/bom/pom.xml#L59-L63[here] and finally, https://github.com/spring-projects/spring-data-build/blob/2.2.4.RELEASE/bom/pom.xml#L66-L70[here].
+
+The point is, when using the SD Release Train Maven BOM file, you don't have to care about the individual SD Module versions.  The BOM handles that for you.  You only need to depend on the BOM in your _Spring_ application Maven POM and know that you will have compatible SD Modules built and tested on the same common, core, which means they will work together.
+
+The fact of the matter is, versions are going to be different, even within the _Spring Data_ project portfolio, because each has come into existence at different points in time.  This is also what makes _Spring Boot's_ Dependency Management BOM so important since it curates and harmonizes not only the general _Spring_ portfolio, but also 3rd party Java libraries (e.g. like logging) as well in order to ensure that those libs all work with your _Spring_ applications in tandem with _Spring_ bits seamlessly.
+
+Now that we have beaten this dead horse enough, let's move forward.
