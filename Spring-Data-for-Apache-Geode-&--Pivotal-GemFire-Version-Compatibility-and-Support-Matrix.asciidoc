@@ -8,7 +8,7 @@ This page was created to answer 1 question...
 In addition to answering this question, among many others, this document will also explain:
 
 * How _Spring_ and Apache Geode/Pivotal GemFire <<versioning,Versioning>> work
-* The effects of **Release Cadence**
+* The effects of <<release-cadence,Release Cadence>>
 * Release Frequency's effects on **Compatibility**
 * The difference between **Compatibility** and **Support**
 * The importance of version numbers and their relationships to both **Upstream & Downstream Dependencies** relative to _Spring Data_
@@ -28,6 +28,9 @@ The following section describes how _Spring Data_ modules and Apache Geode / Piv
 == Spring Data Versions
 
 _Spring Data_ uses _**symbolic versions**_ in addition to closely following https://semver.org/[semantic versioning].
+
+[[versioning-spring-data-symbolic]]]
+=== Symbolic Versioning
 
 _Spring Data_ (SD) progresses in a series of https://github.com/spring-projects/spring-data-commons/wiki#release-trains["Release Trains"].  Each SD Release Train is "symbolically" named after a https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=famous%20computer%20scientists[notorious computer scientist] (e.g. ..., _Lovelace_, _Moore_, _Neumann_, ...)
 
@@ -70,3 +73,48 @@ The fact of the matter is, versions are going to be different, even within the _
 > NOTE: _Spring Data_ encompasses much more than simply the "**Main modules**".  Also see the "**Community modules**" and "**Related modules**" on the https://spring.io/projects/spring-data[_Spring Data_ project page] at spring.io[https://spring.io].
 
 Now that we have beaten this dead horse enough, let's move forward.
+
+[[versioning-spring-data-semantic]]
+=== Semantic Versioning
+
+Not only does _Spring Data_ (SD) use _**symbolic versions**_ for, and to group, releases, SD also uses https://semver.org/[_semantic versioning_], expressed as `major.minor.patch` (e.g. SDG `Moore-SR4` is SDG `2.2.4.RELEASE`).
+
+Technically, even with "_semantic, numbered versioning_", the _Spring Data Team_ also combines `major.minor.patch` version numbers with _Milestones_ (e.g. `M1`), _Release Candidates_ (e.g. `RC3`) and GA (i.e. `RELEASE`) version qualifiers.
+
+_Major Minor_ version numbers (e.g. SDG **2.2**.4.RELEASE) progress as you would expect, remaining generally compatible across `major.minor` versions (e.g. `2.0.x`, `2.1.x`, `2.2.x`).
+
+The `Patch` version (a.k.a. "maintenance" version; the _Spring Data Team_ calls them "_service releases_") only occur after a SD _Release Train_ and the individual SD _Modules_ contained in the SD _Release Train_ reaches GA, that is, when the SD _Modules_ reach version `major.minor.0.RELEASE` (e.g. SDG `2.2.0.RELEASE`).  The `RELEASE` version qualifier is only used for the first GA version of the `major.minor` and subsequent _service releases_ (e.g. SDG `2.2.4.RELEASE` which means there have been 4 _service releases_, or _patches_ to the `2.2.0.RELEASE`, or first GA version of SDG `2.2`).
+
+Before the GA release of a new `major.minor` version occurs, the _Spring Data_ Release Train progresses through a series of 1 or more _Milestones_, then _Release Candidate(s)_ and finally, the _Release Train_ reaches its first GA version, approximately 6 months later from the initial `major.minor.0` build snapshot.
+
+The number of _Milestones_ depends on the amount of scope the _Spring Data Team_ has determined for a given SD _Release Train_.  This varies from SD _Release Train_ to _Release Train_.  For instance, SD Ingalls/1.x (e.g. SDG 1.9.x) only had 1 Milestone whereas SD Kay (e.g. SDG 2.0.x) had 4 Milestones prior to final GA release.
+
+The _Spring Data Team_ prefers more frequent releases (Milestones) leading up to a final GA if the new features and enhancements are reasonably involved and we need to garner more feedback from our users on both direction and development (e.g. Think SD Reactive Repositories built on Project Reactor introduced in SD Kay/2.0 combined with core Spring Frameworks new JDK 8 baseline as of 5.0 upon which SD Kay/2.0 was based; 2 very significant changes there).
+
+Still, SD releases are time boxed as much as possible so users can expect a predictable release cadence, particularly to plan and prepare for upgrades given each SD Release Train has a general 18 month support cycle from the first GA (hence "_service releases_).
+
+While _Milestones_ occur during ongoing development work of new features and enhancements, _Spring Data_ Release Candidates are geared towards stabilizing the `major.minor` version.  This generally means only fixing bugs.  We may have 1 or more Release Candidates roughly spaced a couple weeks apart to lock down the release leading to final GA of the `major.minor` version.
+
+Then, the GA version, or first "official" release of the `major.minor` version occurs (e.g. SDG `2.2.0.RELEASE`).  After which, we proceed with series of _service releases_, or patches to that `major.minor` version (e.g. SDG `2.2.x`).  Recently, the number of _service releases_, or _patches_ more closely coincides with _Spring Boot's_ lifecycle.  For instance, _Spring Data_ Moore/2.2 is pulled in downstream by _Spring Boot_ `2.2` and well will continue to support SD Moore/2.2 with _service releases_ / _patches_ for as long as _Spring Boot_ `2.2` is supported and patched.  This does not always perfectly align, but is generally the accepted practice we now follow.
+
+Finally, it is also important to point out that SD _Modules_ each independently builds and depends on their underlying data store.  After all, Spring Data_ (SD) is a common abstraction for, and integration technology, supporting many different data stores.  
+
+SD MongoDB depends on MongoDB, SD Redis depends on Redis, and of course, SD GemFire/Geode depend on Apache Geode and Pivotal GemFire, respectively.  Once the SD _Module_ `major.minor` version reaches _Release Candidate_ status, we fix that SD _Module_ `major.minor` version on whatever the latest underlying data store `major.minor` version is at that time.
+
+For example, SDG Lovelace/2.1 is based on Apache Geode 1.6 and Pivotal GemFire 9.5, which were the latest versions of GemFire/Geode at that time.  Also important is that Pivotal GemFire 9.5 is based on Apache Geode 1.6.  It would not be logical if SDG Lovelace/2.1 was based on Apache Geode 1.9 and Pivotal GemFire 9.5 if the GemFire/Geode versions were not compatible!  This applies the other way too, i.e. SDG Lovelace/2.1 based on Apache Geode 1.2 and Pivotal GemFire 9.5, which is not compatible.
+
+To compare and contrast, SD Moore/2.2 is based on Apache Geode 1.9 and Pivotal GemFire 9.8.  Pivotal GemFire 9.8 is based on Apache Geode 1.9.  SD Kay/2.0 was based on Apache Geode 1.2 and Pivotal GemFire 9.1.  Pivotal GemFire 9.1 was based on Apache Geode 1.2.
+
+Once a SD _Release Train_ and SD _Modules_ are fixed, the SD _Modules_ can only upgrade to _patch_ versions of the underlying data store within _service releases_ of the SD _Release Train_.  For example SDG Moore/2.2 is currently on Apache Geode 1.9.2 and Pivotal GemFire 9.8.6.  It is not OK, however, for SDG Moore/2.2 to move to Apache Geode 1.10/1.11 and Pivotal GemFire 9.9, whatever is available after the first _Release Candidate_ and especially after GA and subsequent _service release_ versions.
+
+More on this topic will be explained further below.
+
+[[versioning-apache-geode-pivotal-gemfire]]
+== Apache Geode & Pivotal GemFire Versions
+
+...
+
+[[release-cadence]]
+= Release Cadence
+
+...
