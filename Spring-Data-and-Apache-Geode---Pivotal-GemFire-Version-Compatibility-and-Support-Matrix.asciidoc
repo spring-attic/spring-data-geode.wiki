@@ -35,7 +35,7 @@ However, the SD Release Train naming conventions are much more than a fancy name
 
 In addition to these "upstream" dependencies, there are also "downstream" dependencies from _Spring Data_, which can have consequences as well, and we will cover this concern in a <<upstream-downstream-dependencies,later section>>.
 
-.Example Spring Data BOM dependency declaration in Spring application Maven POM
+._**Example Spring Data BOM dependency declaration in Spring application Maven POM**_
 ----
 <dependencyManagement>
   <dependency>
