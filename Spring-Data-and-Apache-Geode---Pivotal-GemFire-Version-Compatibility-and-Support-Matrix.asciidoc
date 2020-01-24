@@ -1,0 +1,23 @@
+<<overview>>
+= Overview
+
+This page was created to answer 1 question...
+
+> _What versions of **Apache Geode** and **Pivotal GemFire** is https://spring.io/projects/spring-data[Spring Data] for https://geode.apache.org/[Apache Geode] and https://pivotal.io/pivotal-gemfire[Pivotal GemFire] (https://spring.io/projects/spring-data-geode[SDG]) **built** on?_
+
+In addition to answering this question, among many others, this document will also explain:
+
+* How _Spring_ and Apache Geode/Pivotal GemFire <<versioning,Versioning>> work
+* The effects of **Release Cadence**
+* Release Frequency's effects on **Compatibility**
+* The difference between **Compatibility** and **Support**
+* The importance of **Version Numbers** and their relationships to both Upstream and Downstream dependencies relative to _Spring Data_
+
+Please post comments below for any information you believe is missing or ambiguous.
+
+> **DISCLAIMER**: _This document is a Work-In-Process (WIP) and currently under review.  This document also does NOT represent a legally binding contract between you, your company and https://pivotal.io/[Pivotal Software, Inc.] / https://www.vmware.com/[VMWare, Inc.]  The statements are also subject to change at anytime._
+
+[[versioning]]
+= Versioning
+
+...
