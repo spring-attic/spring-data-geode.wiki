@@ -36,11 +36,11 @@ _Spring Data_ (SD) progresses in a series of https://github.com/spring-projects/
 
 The SD Release Train contains a set of https://spring.io/projects/spring-data[_Spring Data_ Modules] (see "**Main modules**"), which are all based on a "common", core codebase rooted in https://github.com/spring-projects/spring-data-commons#spring-data-commons--[_Spring Data Commons_].  Even higher up, _Spring Data_ is based on the core https://spring.io/projects/spring-framework[_Spring Framework_] itself.
 
-These SD Modules (i.e. "Main" modules; "Community" and "Related" modules are not part of the SD Release Train) all release together in harmony as part of the SD Release Train.  The SD Modules are tested to ensure that they all work together in conjunction with each other when a user depends on the "symbolic" _Spring Data_ version in his/her _Spring_ application dependencies.  This is very important since, after all, it is common for users to be using multiple SD Modules (e.g. Apache Geode with JDBC or JPA, i.e. with a RDBMS) together in a single _Spring_ application.  Clearly, it would be problematic if SD JDBC and SD for Apache Geode depended on and used different versions of _Spring Data Commons_ or the core _Spring Framework_!
+These SD Modules (i.e. "_Main_" modules; "_Community_" and "_Related_" modules are not part of the SD Release Train) all release together in harmony as part of the SD Release Train.  The SD Modules are tested to ensure that they all work together in conjunction with each other when a user depends on the "symbolic" _Spring Data_ version in his/her _Spring_ application dependencies.  This is very important since, after all, it is common for users to be using multiple SD Modules (e.g. Apache Geode with JDBC or JPA, i.e. with a RDBMS) together in a single _Spring_ application.  Clearly, it would be problematic if SD JDBC and SD for Apache Geode depended on and used different versions of _Spring Data Commons_ or the core _Spring Framework_!
 
 In addition to these "upstream" dependencies, there are also "downstream" dependencies from _Spring Data_, which can have consequences as well, and we will cover this concern in a <<upstream-downstream-dependencies,later section>>.
 
-._**Example Spring application Maven POM snippet with a Spring Data BOM dependency management declaration**_
+._**Example Spring application Maven POM snippet using Spring Data BOM dependency management along with individual Spring Data Module dependency declarations**_
 ----
 <dependencyManagement>
   <dependency>
