@@ -17,6 +17,8 @@ Please post comments below for any information you believe is missing or ambiguo
 
 > **DISCLAIMER**: _This document is a Work-In-Process (WIP) and currently under review.  This document also does NOT represent a legally binding contract between you, your company and https://pivotal.io/[Pivotal Software, Inc.] / https://www.vmware.com/[VMWare, Inc.]  The statements are also subject to change at anytime._
 
+> **NOTE**: This page will be replacing the old https://github.com/spring-projects/spring-data-gemfire/wiki/Spring-Data-for-Pivotal-GemFire-Version-Compatibility-Matrix[Spring Data for Pivotal GemFire Version Compatibility Matrix].
+
 [[versioning]]
 = Versioning
 
