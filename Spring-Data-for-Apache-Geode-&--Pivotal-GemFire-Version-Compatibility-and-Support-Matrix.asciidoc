@@ -29,7 +29,7 @@ The following section describes how _Spring Data_ modules and Apache Geode / Piv
 
 _Spring Data_ uses _**symbolic versions**_ in addition to closely following https://semver.org/[semantic versioning].
 
-[[versioning-spring-data-symbolic]]]
+[[versioning-spring-data-symbolic]]
 === Symbolic Versioning
 
 _Spring Data_ (SD) progresses in a series of https://github.com/spring-projects/spring-data-commons/wiki#release-trains["Release Trains"].  Each SD Release Train is "symbolically" named after a https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=famous%20computer%20scientists[notorious computer scientist] (e.g. ..., _Lovelace_, _Moore_, _Neumann_, ...)
