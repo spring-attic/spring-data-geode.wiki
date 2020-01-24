@@ -81,7 +81,9 @@ Now that we have beaten this dead horse enough, let's move forward.
 [[versioning-spring-data-semantic]]
 === Semantic Versioning
 
-Not only does _Spring Data_ (SD) use _**symbolic versions**_ for, and to group, releases, SD also uses https://semver.org/[_semantic versioning_], expressed as `major.minor.patch` (e.g. SDG `Moore-SR4` is SDG `2.2.4.RELEASE`).
+Not only does _Spring Data_ (SD) use _**symbolic versions**_ for, and to group, releases in the SD Release Train, SD also uses https://semver.org/[_semantic versioning_], expressed as `major.minor.patch`.
+
+For example, SDG `Moore-SR4` is SDG `2.2.4.RELEASE`.
 
 Technically, even with "_semantic, numbered versioning_", the _Spring Data Team_ also combines `major.minor.patch` version numbers with _Milestones_ (e.g. `M1`), _Release Candidates_ (e.g. `RC3`) and GA (i.e. `RELEASE`) version qualifiers.
 
