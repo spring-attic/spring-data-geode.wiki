@@ -134,6 +134,8 @@ However, I state this loosely since Apache Geode, and by extension Pivotal GemFi
 
 For example, an Apache Geode application built with 1.6 will not compile with Apache Geode 1.9, depending on the bits of the API that have broken backward compatibility.  Therefore, it not advisable to switch out the underlying binaries of an Apache Geode 1.6 based application and just start using that same Apache Geode application with Apache Geode 1.9 bits, at least not without recompiling it.
 
+Additional technical details will be provided further below.
+
 [[release-cadence]]
 = Release Cadence
 
