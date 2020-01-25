@@ -7,11 +7,11 @@ This page was created to answer 1 question...
 
 In addition to answering this question, among many others, this document will also explain:
 
-* How _Spring_ and Apache Geode/Pivotal GemFire <<versioning,Versioning>> work
-* The effects of <<release-cadence,Release Cadence>>
+* _Spring Data_ and Apache Geode/Pivotal GemFire <<versioning,Versioning>> Explained
+* The <<release-cadence,Release Cadence>> Mismatch
 * Release Frequency's effects on **Compatibility**
-* The difference between **Compatibility** and **Support**
-* The importance of version numbers and their relationships to both **Upstream & Downstream Dependencies** relative to _Spring Data_
+* The Difference between **Compatibility** and **Support**
+* The importance of **Version Numbers** and their relationship to both _upstream & downstream dependencies_, relative to _Spring Data_
 
 Please post questions on https://stackoverflow.com/questions/tagged/spring-data-gemfire[StackOverflow] for any information you believe is missing or ambiguous.
 
