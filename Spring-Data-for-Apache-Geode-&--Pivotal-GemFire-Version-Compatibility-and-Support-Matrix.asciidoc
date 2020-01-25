@@ -128,7 +128,11 @@ More on this topic will be explained further below.
 [[versioning-apache-geode-pivotal-gemfire]]
 == Apache Geode & Pivotal GemFire Versions
 
-...
+Apache Geode and Pivotal GemFire do not use "_symbolic versions_".  Both simply use https://semver.org/[semantic versioning].
+
+However, I state this loosely since Apache Geode, and by extension Pivotal GemFire, have been known to break API binary compatibility across even `minor` versions.  This means an Apache Geode application built with the Apache Geode API in one version will not run with Apache Geode in another `minor` version, and in most cases, will not even compile!
+
+For example, an Apache Geode application built with 1.6 will not compile with Apache Geode 1.9, depending on the bits of the API that have broken backward compatibility.  Therefore, it not advisable to switch out the underlying binaries of an Apache Geode 1.6 based application and just start using that same Apache Geode application with Apache Geode 1.9 bits, at least not without recompiling it.
 
 [[release-cadence]]
 = Release Cadence
