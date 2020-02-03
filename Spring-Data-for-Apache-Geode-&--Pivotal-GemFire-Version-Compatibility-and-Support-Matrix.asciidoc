@@ -1,5 +1,5 @@
-[[introduction]]
-= Introduction
+[[table-of-contents]]
+= Table of Contents
 
 This page was created to answer 1 question...
 
