@@ -66,6 +66,8 @@ This section presents a quick overview and summary of the following sections sta
 
 No version of _Spring Data for Pivotal GemFire_ (SDG) nor Pivotal GemFire itself is currently supported in the "_Historical Support Matrix_" shown above.  All SDG and Pivotal GemFire versions have reached their End-of-Life (EOL).  If you are using 1 of these product versions, you should upgrade immediately!  See the "_Official Support Matrix_" below.
 
+NOTE: _Spring Data for Pivotal GemFire_ (SDG) does not have a _Spring Data_ (SD) Release Train association/version prior to SDG 1.4 since SDG was not part of the SD Release Train in 1.0.x - 1.3.x.  It was a significant effort to incorporate SDG into the SD Release Train.  It also means that you will experience both guarantees as well as consequences of this association, which are explained further below.
+
 .**_Spring Data for Apache Geode & Pivotal GemFire Official Support Matrix_**
 |===
 | SDG | Latest | SD Release Train | EOL | Spring Framework | Apache Geode | Pivotal GemFire
