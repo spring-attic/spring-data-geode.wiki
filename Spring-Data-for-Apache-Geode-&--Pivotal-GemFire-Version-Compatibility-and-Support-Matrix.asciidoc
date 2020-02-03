@@ -156,9 +156,7 @@ More on this topic will be explained further below.
 
 Apache Geode and Pivotal GemFire do not use "_symbolic versions_".  Both simply use https://semver.org/[semantic versioning].
 
-However, I state this loosely since Apache Geode, and by extension Pivotal GemFire, have been known to break API binary compatibility across even `minor` versions.  This means an Apache Geode application built with the Apache Geode API in one version will not run with Apache Geode in another `minor` version, and in most cases, will not even compile!
-
-For example, an Apache Geode application built with 1.6 will not compile with Apache Geode 1.9, depending on the bits of the API that have broken backward compatibility.  Therefore, it is not advisable to switch out the underlying binaries of an Apache Geode 1.6 based application and just start using that same Apache Geode application with Apache Geode 1.9 bits, at least not without recompiling it, first.
+It is not advisable to change the underlying binaries of either Apache Geode or Pivotal GemFire for a particular Spring Data for Apache Geode or Pivotal GemFire version since GemFire/Geode API compatibility is not guaranteed.  There have been known issues when switching the bits.  For instance, changing the underlying Apache Geode or Pivotal GemFire binaries of SDG 1.6, which is firmly based on Apache Geode 1.6 & Pivotal GemFire 9.5, to Apache Geode 1.7 or 1.8 and Pivotal GemFire to 9.6 or 9.7 is not guaranteed to work in all cases.
 
 Additional technical details will be provided further below.
 
