@@ -243,7 +243,7 @@ Apache Geode and Pivotal GemFire do not use "_symbolic versions_".  Both simply 
 
 It is not advisable to change the underlying binaries of either Apache Geode or Pivotal GemFire for a particular Spring Data for Apache Geode or Pivotal GemFire version since GemFire/Geode API binary compatibility is not guaranteed.  There have been known issues when switching the baseline bits.
 
-For instance, changing the underlying Apache Geode or Pivotal GemFire binaries of SDG Lovelace/2.1, which is firmly based on Apache Geode 1.6 & Pivotal GemFire 9.5, to Apache Geode 1.7, 1.8 or later and Pivotal GemFire to 9.6, 9.7 or later is not guaranteed to work in all cases.
+For instance, changing the underlying Apache Geode or Pivotal GemFire binaries of SDG Lovelace/2.1, which is firmly based on Apache Geode 1.6 & Pivotal GemFire 9.5, to Apache Geode 1.7, 1.8 or later and Pivotal GemFire 9.6, 9.7 or later is not guaranteed to work in all cases.
 
 With regards to _semantic versioning_, users should be aware that not all minor enhancements nor bug fixes are back ported to previous, still supported, versions of Apache Geode and Pivotal GemFire.  In many cases, users are required to upgrade.  This can pose serious challenges when it comes to Spring Data's _compatibility_ for Apache Geode or Pivotal GemFire.
 
