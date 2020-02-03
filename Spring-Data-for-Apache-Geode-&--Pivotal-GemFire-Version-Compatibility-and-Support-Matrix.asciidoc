@@ -22,9 +22,11 @@ Please post questions on https://stackoverflow.com/questions/tagged/spring-data-
 [[overview]]
 = Overview
 
-This section presents a quick overview and summary of the following sections starting with the "_Support Matrix_". After the "_Support Matrix_", you will find the "_Compatibility Matrix_".  Keep in mind that "_support_" and "_compatibility_" are not the same thing.
+This overview provides a quick summary of the sections to follow starting with the "_Support Matrix_".
 
-.Legend
+After the "_Support Matrix_", you will find the "_Compatibility Matrix_".  Keep in mind that "_support_" and "_compatibility_" are not the same thing.
+
+._Legend_
 |===
 | Acronym | Definition
 
@@ -46,13 +48,17 @@ This section presents a quick overview and summary of the following sections sta
 [[overview-support-matrix]]
 === SDG Support Matrix
 
-This sub-section specifies the "**_supported_**" versions of _Spring Data_ for Apache Geode & Pivotal GemFire.  This means we "guarantee" SDG will work completely with the versions of Apache Geode & Pivotal GemFire declared in the matrices.
+This "_Support Matrix_" specifies the "**_supported_**" versions of _Spring Data_ for Apache Geode & Pivotal GemFire.
+
+By "_support_" we mean we "guarantee" SDG will work completely with the versions of Apache Geode & Pivotal GemFire declared in the matrices.
 
 If a feature is missing, a function is broken, a CVE is found, or generally speaking, if any behavior of Apache Geode or Pivotal GemFire in a _Spring_ context is not correct, then we will take steps to fix the issue until the problem is resolved, meaning either a fix as been made or a workaround is provided.  
 
-All changes (missing required features, minor enhancements, bug fixes, CVEs, etc) are only made in the next milestone version (e.g. `2.3.0.M3` iff `2.3.0.M2` is current) or service release (e.g. `2.2.5.RELEASE` iff `2.2.4.RELEASE` is current).
+All changes (missing required features, minor enhancements, bug fixes, CVEs, etc) that are possible to resolve are only made in the next iteration (e.g. `2.3.0.M3` if `2.3.0.M2` is current, or `2.3.0.RC2` if `2.3.0.RC1` is current) or service release (e.g. `2.2.5.RELEASE` if `2.2.4.RELEASE` is current).
 
-IMPORTANT: Not all issues with Apache Geode or Pivotal GemFire in a _Spring_ context are _Spring_ issues.  In many cases, these issues can be reproduced with no _Spring_ present at all!  It is very important to distinguish where the root cause of the problem lies for the proper and most efficient resolution of your problem.
+IMPORTANT: Not all issues with Apache Geode or Pivotal GemFire in a _Spring_ context are _Spring_ issues.  In many cases, these issues can be reproduced with no _Spring_ bits present at all!  It is very important to distinguish where the root cause of a problem lies for the proper and most efficient resolution of your problem.
+
+WARNING: If the problem can be proven to be caused by _Spring_ bits (HINT: test case), then you must reproduce the problem using the latest patch version of SDG in your "supported" `major.minor` version.  For example, if you are using SDG Moore/2.2, then you must reproduce the problem with the latest patch version of SD Moore/2.2.  For example, if `2.2.4.RELEASE` is the latest release of SDG Moore/2.2 and you are using less than `2.2.4.RELEASE` (e.g. `2.2.3.RELEASE`), then you should upgrade and test with the latest version before reporting your issue.
 
 [[overview-support-matrix-historical]]
 ===== SDG Historical Support Matrix
