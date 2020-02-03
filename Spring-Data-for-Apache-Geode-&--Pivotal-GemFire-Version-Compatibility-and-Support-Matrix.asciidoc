@@ -28,13 +28,13 @@ This section presents a quick overview and summary of the following sections sta
 |===
 | Acronym | Definition
 
-| SD   | Spring Data
-
-| SDG  | Spring Data for Apache Geode and/or Pivotal GemFire
-
 | ASAP | As Soon As Possible
 
 | EOL  | End of Life
+
+| SD   | Spring Data
+
+| SDG  | Spring Data for Apache Geode and/or Pivotal GemFire
 
 | TBD  | To Be Determined
 |===
