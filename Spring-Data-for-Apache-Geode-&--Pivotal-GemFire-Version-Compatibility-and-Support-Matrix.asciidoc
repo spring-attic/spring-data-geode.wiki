@@ -55,7 +55,7 @@ No version of _Spring Data for Pivotal GemFire_ (SDG) nor Pivotal GemFire itself
 |===
 | SDG | Latest | SD Release Train | EOL | Spring Framework | Apache Geode | Pivotal GemFire
 
-| 2.0.x | 2.0.14.RELEASE | https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Kay[Kay] | 5.0.x.RELEASE | March 2019 | https://github.com/spring-projects/spring-data-geode/blob/2.0.14.RELEASE/pom.xml#L25[1.2.1] | https://github.com/spring-projects/spring-data-gemfire/blob/2.0.14.RELEASE/pom.xml#L25[9.1.1]
+| 2.0.x | 2.0.14.RELEASE | https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Kay[Kay] | March 2019 | 5.0.x.RELEASE | https://github.com/spring-projects/spring-data-geode/blob/2.0.14.RELEASE/pom.xml#L25[1.2.1] | https://github.com/spring-projects/spring-data-gemfire/blob/2.0.14.RELEASE/pom.xml#L25[9.1.1]
 
 | **2.1.x** | **2.1.15.RELEASE** | https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Lovelace[Lovelace] | ~October 2020 | 5.1.x.RELEASE | https://github.com/spring-projects/spring-data-geode/blob/2.1.15.RELEASE/pom.xml#L25[1.6.0] | https://github.com/spring-projects/spring-data-gemfire/blob/2.1.15.RELEASE/pom.xml#L25[9.5.4]
 
