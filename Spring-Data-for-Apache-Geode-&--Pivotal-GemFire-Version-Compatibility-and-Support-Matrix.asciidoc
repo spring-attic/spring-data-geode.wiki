@@ -7,7 +7,7 @@ This page was created to answer 1 question...
 
 In addition to answering this question, among many others, this document will also explain:
 
-* _Spring Data_ and Apache Geode/Pivotal GemFire <<versioning,Versioning>> Explained
+* _Spring Data_ and Apache Geode/Pivotal GemFire <<versioning,Versioning>>
 * The <<release-cadence,Release Cadence>> Mismatch
 * Release Frequency's effects on **Compatibility**
 * The Difference between **Compatibility** and **Support**
