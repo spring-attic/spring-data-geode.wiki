@@ -95,7 +95,7 @@ IMPORTANT: _Spring Data_ Modules (e.g. SDG) and Release Trains (e.g. Lovelace) m
 
 _Spring Data_ (SD) Release Trains and Modules generally have a 18 month support cycle from the moment the first GA version of a specific SD Release Train occurs.  This means 18 months from a `major.minor.0.RELEASE` (e.g. `2.1.0.RELEASE`), which is considered the first GA version of the `major.minor` version (e.g. `2.1`, referred to as `Lovelace-RELEASE`).
 
-After the first GA, the support clock starts ticking and a series of service releases (a.k.a. maintenance versions, or patches) to the `major.minor` version occur over the next 18 months.  This is symbolized as, for example, Lovelace-SR15 (now the 15th patch, maintenance version, service release) of Spring Data Lovelace/2.1 since the first GA. The official version number in this case is `2.1.15.RELEASE`.  These patches continue roughly every 6 to 8 weeks until EOL occurs.
+After the first GA, the support clock starts ticking and a series of service releases (a.k.a. maintenance versions or patches) to the `major.minor` version occur over the next 18 months.  This is symbolized as, for example, `Lovelace-SR15` (now the 15th patch, maintenance version, or service release) of _Spring Data_ Lovelace/2.1 since the first GA. The official version number in this case is `2.1.15.RELEASE`.  These patches continue roughly every 6 to 8 weeks until EOL occurs.
 
 
 [[versioning]]
