@@ -22,9 +22,9 @@ Please post questions on https://stackoverflow.com/questions/tagged/spring-data-
 [[overview]]
 = Overview
 
-This section presents a quick overview and summary of the following sections starting with the "Support" Matrix.
+This section presents a quick overview and summary of the following sections starting with the "_Support Matrix_".
 
-.Spring Data (SD) for Pivotal GemFire (SDG) Historical Support Matrix
+.**_Spring Data (SD) for Pivotal GemFire (SDG) Historical Support Matrix_**
 |===
 | SDG | Latest | SD Release Train | Spring Framework | Pivotal GemFire
 
@@ -49,7 +49,7 @@ This section presents a quick overview and summary of the following sections sta
 | 1.9.x  | 1.9.23.RELEASE | https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Ingalls[Ingalls] | 4.3.x.RELEASE | https://github.com/spring-projects/spring-data-gemfire/blob/1.9.23.RELEASE/pom.xml#L25[8.2.13]
 |===
 
-No version of Spring Data for Pivotal GemFire (SDG) nor Pivotal GemFire itself is currently supported in the Historical Support Matrix above.  All SDG and Pivotal GemFire versions have reached their End-of-Life (EOL).  If you are using 1 of these product versions, you should upgrade immediately!  See below.
+No version of _Spring Data for Pivotal GemFire_ (SDG) nor Pivotal GemFire itself is currently supported in the "_Historical Support Matrix_" shown above.  All SDG and Pivotal GemFire versions have reached their End-of-Life (EOL).  If you are using 1 of these product versions, you should upgrade immediately!  See the "_Official Support Matrix_" below.
 
 .Spring Data (SD) for Apache Geode & Pivotal GemFire (SDG) Official Support Matrix
 |===
