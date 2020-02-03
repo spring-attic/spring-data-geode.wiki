@@ -26,7 +26,7 @@ This section presents a quick overview and summary of the following sections sta
 
 .Spring Data (SD) for Pivotal GemFire (SDG) Historical Support Matrix
 |===
-| SDG    | Latest        | SD Release Train | Spring Framework | Pivotal GemFire
+| SDG | Latest | SD Release Train | Spring Framework | Pivotal GemFire
 
 | 1.0.x  | 1.0.1.RELEASE | NA               | 3.0.x.RELEASE    | https://github.com/spring-projects/spring-data-gemfire/blob/1.0.x/pom.xml#L118[6.5.1.4]
 
@@ -49,18 +49,25 @@ This section presents a quick overview and summary of the following sections sta
 | 1.9.x  | 1.9.22.RELEASE | https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Ingalls[Ingalls] | 4.3.x.RELEASE | https://github.com/spring-projects/spring-data-gemfire/blob/1.9.22.RELEASE/pom.xml#L25[8.2.13]
 |===
 
+No version of Spring Data for Pivotal GemFire (SDG) nor Pivotal GemFire itself is currently supported in the Historical Support Matrix above.  All SDG and Pivotal GemFire versions have reached their end-of-life (EOL).  If you are using 1 of these versions, you should upgrade immediately!  See below.
 
 .Spring Data (SD) for Apache Geode & Pivotal GemFire (SDG) Official Support Matrix
 |===
-| SDG   | Latest         | SD Release Train | Spring Framework | Pivotal GemFire
+| SDG | Latest | SD Release Train | Spring Framework | Apache Geode | Pivotal GemFire
 
-| 2.0.x | 2.0.14.RELEASE | https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Kay[Kay] | 5.0.x.RELEASE | https://github.com/spring-projects/spring-data-gemfire/blob/2.0.14.RELEASE/pom.xml#L25[9.1.1]
+| 2.0.x | 2.0.14.RELEASE | https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Kay[Kay] | 5.0.x.RELEASE | https://github.com/spring-projects/spring-data-geode/blob/2.0.14.RELEASE/pom.xml#L25[1.2.1] | https://github.com/spring-projects/spring-data-gemfire/blob/2.0.14.RELEASE/pom.xml#L25[9.1.1]
 
-| **2.1.x** | **2.1.15.RELEASE** | https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Lovelace[Lovelace] | 5.1.x.RELEASE | https://github.com/spring-projects/spring-data-gemfire/blob/2.1.15.RELEASE/pom.xml#L25[9.5.4]
+| **2.1.x** | **2.1.15.RELEASE** | https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Lovelace[Lovelace] | 5.1.x.RELEASE | https://github.com/spring-projects/spring-data-geode/blob/2.1.15.RELEASE/pom.xml#L25[1.6.0] | https://github.com/spring-projects/spring-data-gemfire/blob/2.1.15.RELEASE/pom.xml#L25[9.5.4]
 
-| **2.2.x** | **2.2.4.RELEASE** | https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Moore[Moore] | 5.2.x.RELEASE | https://github.com/spring-projects/spring-data-gemfire/blob/2.2.4.RELEASE/pom.xml#L25[9.8.4]
+| **2.1.x** | **2.1.16.BUILD-SNAPSHOT** | https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Lovelace[Lovelace] | 5.1.x.RELEASE | https://github.com/spring-projects/spring-data-geode/blob/2.1.x/pom.xml#L25[1.6.0] | https://github.com/spring-projects/spring-data-gemfire/blob/2.1.x/pom.xml#L25[9.5.4]
 
-| **2.3.x** | **2.3.0.BUILD-SNAPSHOT** | https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Neumann[Neumann] | 5.2.x.RELEASE | https://github.com/spring-projects/spring-data-geode/blob/master/spring-data-gemfire/pom.xml#L22[9.9.1]
+| **2.2.x** | **2.2.4.RELEASE** | https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Moore[Moore] | 5.2.x.RELEASE | https://github.com/spring-projects/spring-data-geode/blob/2.2.4.RELEASE/pom.xml#L25[1.9.2] | https://github.com/spring-projects/spring-data-gemfire/blob/2.2.4.RELEASE/pom.xml#L25[9.8.4]
+
+| **2.2.x** | **2.2.5.BUILD-SNAPSHOT** | https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Moore[Moore] | 5.2.x.RELEASE | https://github.com/spring-projects/spring-data-geode/blob/2.2.x/pom.xml#L25[1.9.2] | https://github.com/spring-projects/spring-data-gemfire/blob/2.2.x/pom.xml#L25[9.8.6]
+
+| **2.3.x** | **2.3.0.M2** | https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Neumann[Neumann] | 5.2.x.RELEASE | https://github.com/spring-projects/spring-data-geode/blob/2.3.0.M2/spring-data-geode/pom.xml#L23[1.11.0] | https://github.com/spring-projects/spring-data-geode/blob/2.3.0.M2/spring-data-gemfire/pom.xml#L22[9.9.1]
+
+| **2.3.x** | **2.3.0.BUILD-SNAPSHOT** | https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Neumann[Neumann] | 5.2.x.RELEASE | https://github.com/spring-projects/spring-data-geode/blob/master/spring-data-geode/pom.xml#L23[1.11.0] | https://github.com/spring-projects/spring-data-geode/blob/master/spring-data-gemfire/pom.xml#L22[9.9.1]
 |===
 
 [[versioning]]
