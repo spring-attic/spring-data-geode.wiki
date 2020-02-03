@@ -34,7 +34,7 @@ This section presents a quick overview and summary of the following sections sta
 
 | EOL | End of Life
 
-| TBD | 
+| TBD | To Be Determined
 |===
 
 .**_Spring Data (SD) for Pivotal GemFire (SDG) Historical Support Matrix_**
