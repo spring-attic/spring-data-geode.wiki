@@ -65,9 +65,9 @@ No version of _Spring Data for Pivotal GemFire_ (SDG) nor Pivotal GemFire itself
 
 | **2.2.x** | **2.2.5.BUILD-SNAPSHOT** | https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Moore[Moore] | ~March 2021 | 5.2.x.RELEASE | https://github.com/spring-projects/spring-data-geode/blob/2.2.x/pom.xml#L25[1.9.2] | https://github.com/spring-projects/spring-data-gemfire/blob/2.2.x/pom.xml#L25[9.8.6]
 
-| **2.3.x** | **2.3.0.M2** | https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Neumann[Neumann] | NA | 5.2.x.RELEASE | https://github.com/spring-projects/spring-data-geode/blob/2.3.0.M2/spring-data-geode/pom.xml#L23[1.11.0] | https://github.com/spring-projects/spring-data-geode/blob/2.3.0.M2/spring-data-gemfire/pom.xml#L22[9.9.1]
+| **2.3.x** | **2.3.0.M2** | https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Neumann[Neumann] | TBD | 5.2.x.RELEASE | https://github.com/spring-projects/spring-data-geode/blob/2.3.0.M2/spring-data-geode/pom.xml#L23[1.11.0] | https://github.com/spring-projects/spring-data-geode/blob/2.3.0.M2/spring-data-gemfire/pom.xml#L22[9.9.1]
 
-| **2.3.x** | **2.3.0.BUILD-SNAPSHOT** | https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Neumann[Neumann] | NA | 5.2.x.RELEASE | https://github.com/spring-projects/spring-data-geode/blob/master/spring-data-geode/pom.xml#L23[1.11.0] | https://github.com/spring-projects/spring-data-geode/blob/master/spring-data-gemfire/pom.xml#L22[9.9.1]
+| **2.3.x** | **2.3.0.BUILD-SNAPSHOT** | https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Neumann[Neumann] | TBD | 5.2.x.RELEASE | https://github.com/spring-projects/spring-data-geode/blob/master/spring-data-geode/pom.xml#L23[1.11.0] | https://github.com/spring-projects/spring-data-geode/blob/master/spring-data-gemfire/pom.xml#L22[9.9.1]
 |===
 
 [[versioning]]
