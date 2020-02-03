@@ -28,7 +28,7 @@ SD == Spring Data
 
 .Spring Data for Pivotal GemFire Historical Support Matrix
 |===
-| Spring Data GemFire | Latest        | SD Release Train | Spring Framework | Pivotal GemFire |
+| Spring Data GemFire | Latest        | SD Release Train | Spring Framework | Pivotal GemFire
 
 | 1.0.x               | 1.0.1.RELEASE | NA               | 3.0.x.RELEASE    | [6.5.1.4](https://github.com/spring-projects/spring-data-gemfire/blob/1.0.x/pom.xml#L118)
 
@@ -54,7 +54,7 @@ SD == Spring Data
 
 .Spring Data for Apache Geode & Pivotal GemFire Official Support Matrix
 |===
-| Spring Data GemFire/Geode | Latest        | SD Release Train | Spring Framework | Pivotal GemFire |
+| Spring Data GemFire/Geode | Latest        | SD Release Train | Spring Framework | Pivotal GemFire
 
 | 2.0.x                     | 2.0.14.RELEASE | [Kay](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Kay) | 5.0.x.RELEASE     | [9.1.1](https://github.com/spring-projects/spring-data-gemfire/blob/2.0.14.RELEASE/pom.xml#L25)
 
