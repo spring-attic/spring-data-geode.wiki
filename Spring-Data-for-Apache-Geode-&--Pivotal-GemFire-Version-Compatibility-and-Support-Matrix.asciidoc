@@ -22,13 +22,15 @@ Please post questions on https://stackoverflow.com/questions/tagged/spring-data-
 [[overview]]
 = Overview
 
-This section presents a quick overview and summary of the following sections starting with the "_Support Matrix_".
+This section presents a quick overview and summary of the following sections starting with the "_Support Matrix_". After the "_Support Matrix_", you will find the "_Compatibility Matrix_".  Keep in mind that "_support_" and "_compatibility_" are not the same thing.
 
 .Legend
 |===
 | Acronym | Definition
 
 | a.k.a. | Also Known As
+
+| IFF| If and Only If
 
 | ASAP | As Soon As Possible
 
@@ -40,6 +42,17 @@ This section presents a quick overview and summary of the following sections sta
 
 | TBD  | To Be Determined
 |===
+
+[[overview-support-matrix]]
+=== SDG Support Matrix
+
+This sub-section specifies the "**_supported_**" versions of _Spring Data_ for Apache Geode & Pivotal GemFire.  This means we "guarantee" SDG will work completely with the versions of Apache Geode & Pivotal GemFire declared in the matrices.
+
+If a feature is missing, a function is broken, a CVE is found, or generally speaking, if any behavior of Apache Geode or Pivotal GemFire in a _Spring_ context is not correct, then we will take steps to fix the issue until the problem is resolved, meaning either a fix as been made or a workaround is provided.  
+
+All changes (missing required features, minor enhancements, bug fixes, CVEs, etc) are only made in the next milestone version (e.g. `2.3.0.M3` iff `2.3.0.M2` is current) or service release (e.g. `2.2.5.RELEASE` iff `2.2.4.RELEASE` is current).
+
+IMPORTANT: Not all issues with Apache Geode or Pivotal GemFire in a _Spring_ context are _Spring_ issues.  In many cases, these issues can be reproduced with no _Spring_ present at all!  It is very important to distinguish where the root cause of the problem lies for the proper and most efficient resolution of your problem.
 
 .**_Spring Data (SD) for Pivotal GemFire (SDG) Historical Support Matrix_**
 |===
@@ -93,9 +106,16 @@ WARNING: Apache Geode 1.6.x and Pivotal GemFire 9.5.x are no longer supported!  
 
 IMPORTANT: _Spring Data_ Modules (e.g. SDG) and Release Trains (e.g. Lovelace) may have different support cycles than either Apache Geode or Pivotal GemFire itself.  While these support cycles overlap it is possible and likely that 1 may end before the other.  For instance, Apache Geode 1.6 and Pivotal GemFire 9.5 have already reached their EOL (i.e. Apache Geode 1.6 is no longer available from the https://geode.apache.org/releases/[website] and Pivotal GemFire is no longer available in https://network.pivotal.io/products/pivotal-gemfire[PivNet] for download, which generally implies these versions are no longer supported), yet SDG Lovelace/2.1.x is still in support until ~October 2020.  While SDG outlasted either Apache Geode or Pivotal GemFire in this case, the opposite situation can happen as well.  Generally, you should take this to mean that your support is now limited and you are also strongly recommended to upgrade ASAP.  While no more changes will be back ported if the SD Release Train reaches EOL, on the same note, very few if any changes will be back ported to a SD Release Train (e.g. Lovelace/2.1.x) when the underlying data store modules (i.e. Apache Geode & Pivotal GemFire) are no longer supported.
 
-_Spring Data_ (SD) Release Trains and Modules generally have a 18 month support cycle from the moment the first GA version of a specific SD Release Train occurs.  This means 18 months from a `major.minor.0.RELEASE` (e.g. `2.1.0.RELEASE`), which is considered the first GA version of the `major.minor` version (e.g. `2.1`, referred to as `Lovelace-RELEASE`).
+_Spring Data_ (SD) Release Trains and Modules generally have a 18 month support cycle from the moment the first GA version of a specific SD Release Train occurs.  This means 18 months from a `major.minor.0.RELEASE` (e.g. `2.1.0.RELEASE`, referred to as `Lovelace-RELEASE`), which is considered the first GA version of the `major.minor` version (e.g. `2.1`).
 
-After the first GA, the support clock starts ticking and a series of service releases (a.k.a. maintenance versions or patches) to the `major.minor` version occur over the next 18 months.  This is symbolized as, for example, `Lovelace-SR15` (now the 15th patch, maintenance version, or service release) of _Spring Data_ Lovelace/2.1 since the first GA. The official version number in this case is `2.1.15.RELEASE`.  These patches continue roughly every 6 to 8 weeks until EOL occurs.
+After the first GA version of a `major.minor` (e.g. `2.1`), the support clock starts ticking and a series of service releases (a.k.a. maintenance versions or patches) to the `major.minor` version occur over the next 18 months.
+
+For example, this is symbolized as `Lovelace-SR15` or `2.1.15.RELEASE`, which is the 15th patch, maintenance version, or service release of _Spring Data_ Lovelace/2.1 since the first GA version (i.e. `Lovelace-RELEASE` or `2.1.0.RELEASE`). These patches will continue roughly every 6 to 8 weeks until EOL occurs.
+
+[[overview-compatibility-matrix]]
+=== SDG Compatibility Matrix
+
+...
 
 
 [[versioning]]
