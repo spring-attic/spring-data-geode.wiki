@@ -30,17 +30,17 @@ This section presents a quick overview and summary of the following sections sta
 
 | a.k.a. | Also Known As
 
-| IFF| If and Only If
+| ASAP   | As Soon As Possible
 
-| ASAP | As Soon As Possible
+| EOL    | End of Life
 
-| EOL  | End of Life
+| IFF    | If and Only If
 
-| SD   | Spring Data
+| SD     | Spring Data
 
-| SDG  | Spring Data for Apache Geode and/or Pivotal GemFire
+| SDG    | Spring Data for Apache Geode and/or Pivotal GemFire
 
-| TBD  | To Be Determined
+| TBD    | To Be Determined
 |===
 
 [[overview-support-matrix]]
