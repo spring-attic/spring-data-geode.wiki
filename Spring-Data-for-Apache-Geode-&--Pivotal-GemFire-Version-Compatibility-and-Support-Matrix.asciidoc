@@ -15,7 +15,7 @@ In addition to answering this question, among many others, this document will al
 
 Please post questions on https://stackoverflow.com/questions/tagged/spring-data-gemfire[StackOverflow] for any information you believe is missing or ambiguous.
 
-> **DISCLAIMER**: _This document is a Work-In-Process (WIP) and currently under review.  This document also does NOT represent a legally binding contract between you, your company and https://pivotal.io/[Pivotal Software, Inc.] / https://www.vmware.com/[VMWare, Inc.]  The statements are also subject to change at anytime._
+> **DISCLAIMER**: _This document is a work-in-progress (WIP) and currently under review.  This document also does NOT represent a legally binding contract between you, your company and https://pivotal.io/[Pivotal Software, Inc.] / https://www.vmware.com/[VMWare, Inc.]  The statements are also subject to change at anytime._
 
 > **NOTE**: This page will be replacing the old https://github.com/spring-projects/spring-data-gemfire/wiki/Spring-Data-for-Pivotal-GemFire-Version-Compatibility-Matrix[Spring Data for Pivotal GemFire Version Compatibility Matrix].
 
