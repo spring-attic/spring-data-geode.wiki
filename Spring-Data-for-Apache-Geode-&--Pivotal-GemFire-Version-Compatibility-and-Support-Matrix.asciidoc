@@ -31,19 +31,19 @@ After the "_Support Matrix_", you will find the "_Compatibility Matrix_".  Keep 
 |===
 | Acronym | Definition
 
-|[.small] a.k.a. |[.small] Also Known As
+|[.small]a.k.a. |[.small]Also Known As
 
-|[.small] ASAP   |[.small] As Soon As Possible
+|[.small]ASAP   |[.small]As Soon As Possible
 
-|[.small] EOL    |[.small] End of Life
+|[.small]EOL    |[.small]End of Life
 
-|[.small] IFF    |[.small] If and Only If
+|[.small]IFF    |[.small]If and Only If
 
-|[.small] SD     |[.small] Spring Data
+|[.small]SD     |[.small]Spring Data
 
-|[.small] SDG    |[.small] Spring Data for Apache Geode and/or Pivotal GemFire
+|[.small]SDG    |[.small]Spring Data for Apache Geode and/or Pivotal GemFire
 
-|[.small] TBD    |[.small] To Be Determined
+|[.small]TBD    |[.small]To Be Determined
 |===
 
 [[overview-support-matrix]]
