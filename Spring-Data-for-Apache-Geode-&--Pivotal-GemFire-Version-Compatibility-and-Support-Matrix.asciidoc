@@ -13,7 +13,7 @@ In addition to answering this question, among many others, this document will al
 * Difference between **Compatibility** & **Support**
 * Importance of **Version Numbers** and their relationship to both _upstream & downstream dependencies_, relative to _Spring Data_
 
-Please post questions on https://stackoverflow.com/questions/tagged/spring-data-gemfire[StackOverflow] for any information you believe is missing or ambiguous.
+Please post questions on https://stackoverflow.com/questions/tagged/spring-data-gemfire[StackOverflow] for any information you believe is missing, incorrect or ambiguous.
 
 > **DISCLAIMER**: _This document is a work-in-progress (WIP) and currently under review.  This document also does NOT represent a legally binding contract between you, your company and https://pivotal.io/[Pivotal Software, Inc.] / https://www.vmware.com/[VMWare, Inc.]  The statements are also subject to change at anytime._
 
