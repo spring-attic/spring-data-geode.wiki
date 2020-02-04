@@ -123,7 +123,7 @@ For example, this is symbolized as `Lovelace-SR15` or `2.1.15.RELEASE`, which is
 
 .**_Spring Data for Apache Geode Version Compatibility Matrix_**
 |===
-| SDG | Geode 1.6.0 | Geode `1.7.0` | Geode `1.8.0` | Geode `1.9.2` | Geode `1.10.0` | Geode `1.11.0`
+| SDG | Geode `1.6.0` | Geode `1.7.0` | Geode `1.8.0` | Geode `1.9.2` | Geode `1.10.0` | Geode `1.11.0`
 
 | `2.1.15.RELEASE` 
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-geode%2F2.1.x&subject=Build[link=https://jenkins.spring.io/view/SpringData/job/spring-data-geode/job/2.1.x/] 
