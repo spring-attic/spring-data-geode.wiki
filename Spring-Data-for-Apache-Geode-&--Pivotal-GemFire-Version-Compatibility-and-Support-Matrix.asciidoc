@@ -54,7 +54,7 @@ By "_support_" we mean that SDG is "guaranteed" to work with the versions of Apa
 
 If a feature is missing, a function is broken, a CVE is found, or if any behavior of Apache Geode or Pivotal GemFire in a _Spring_ context is not correct, then we will take steps to fix the issue until the problem is resolved, meaning either a fix as been made or a workaround is provided.  
 
-All changes (missing required features, minor enhancements, bug fixes, CVEs, etc) that are possible to resolve are only made in the next development iteration (e.g. `2.3.0.M3` if `2.3.0.M2` is current, or `2.3.0.RC2` if `2.3.0.RC1` is current) or service release (e.g. `2.2.5.RELEASE` if `2.2.4.RELEASE` is current).
+All changes (missing features, minor enhancements, bug fixes, CVEs, etc) that are possible to resolve are only made in the next development iteration (e.g. `2.3.0.M3` if `2.3.0.M2` is current, or `2.3.0.RC2` if `2.3.0.RC1` is current) or service release (e.g. `2.2.5.RELEASE` if `2.2.4.RELEASE` is current).
 
 IMPORTANT: Not all issues with Apache Geode or Pivotal GemFire in a _Spring_ context are _Spring_ issues.  In many cases, these issues can be reproduced with no _Spring_ bits present at all!  It is very important to distinguish where the root cause of a problem lies for the proper and most efficient resolution of your problem.
 
