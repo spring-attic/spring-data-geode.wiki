@@ -19,13 +19,6 @@ Please post questions on https://stackoverflow.com/questions/tagged/spring-data-
 
 > **NOTE**: This page will be replacing the old https://github.com/spring-projects/spring-data-gemfire/wiki/Spring-Data-for-Pivotal-GemFire-Version-Compatibility-Matrix[Spring Data for Pivotal GemFire Version Compatibility Matrix].
 
-[[overview]]
-= Overview
-
-The overview provides a quick summary of the sections that follow starting with the "_Support Matrix_".
-
-After the "_Support Matrix_", you will find the "_Compatibility Matrix_".  Keep in mind that "_support_" and "_compatibility_" are not the same thing!
-
 ._Legend_
 |===
 | Acronym | Definition
@@ -34,6 +27,13 @@ After the "_Support Matrix_", you will find the "_Compatibility Matrix_".  Keep 
 
 | SDG    | Spring Data for Apache Geode and/or Pivotal GemFire
 |===
+
+[[overview]]
+= Overview
+
+The overview provides a quick summary of the sections that follow starting with the "_Support Matrix_".
+
+After the "_Support Matrix_", you will find the "_Compatibility Matrix_".  Keep in mind that "_support_" and "_compatibility_" are not the same thing!
 
 [[overview-support-matrix]]
 === SDG Support Matrix
