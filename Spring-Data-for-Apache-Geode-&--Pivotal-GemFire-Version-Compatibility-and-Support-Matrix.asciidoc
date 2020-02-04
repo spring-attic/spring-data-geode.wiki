@@ -30,19 +30,9 @@ After the "_Support Matrix_", you will find the "_Compatibility Matrix_".  Keep 
 |===
 | Acronym | Definition
 
-| a.k.a. | Also Known As
-
-| ASAP   | As Soon As Possible
-
-| EOL    | End of Life
-
-| IFF    | If and Only If
-
 | SD     | Spring Data
 
 | SDG    | Spring Data for Apache Geode and/or Pivotal GemFire
-
-| TBD    | To Be Determined
 |===
 
 [[overview-support-matrix]]
