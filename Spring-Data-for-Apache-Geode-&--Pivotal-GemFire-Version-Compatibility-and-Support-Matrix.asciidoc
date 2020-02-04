@@ -27,23 +27,23 @@ The overview provides a quick summary of the sections that follow starting with 
 After the "_Support Matrix_", you will find the "_Compatibility Matrix_".  Keep in mind that "_support_" and "_compatibility_" are not the same thing!
 
 ._Legend_
-[small]
+[cols="1a,2a"]
 |===
 | Acronym | Definition
 
-a| a.k.a. | Also Known As
+|[.small] a.k.a. |[.small] Also Known As
 
-a| ASAP   | As Soon As Possible
+|[.small] ASAP   |[.small] As Soon As Possible
 
-a| EOL    | End of Life
+|[.small] EOL    |[.small] End of Life
 
-a| IFF    | If and Only If
+|[.small] IFF    |[.small] If and Only If
 
-a| SD     | Spring Data
+|[.small] SD     |[.small] Spring Data
 
-a| SDG    | Spring Data for Apache Geode and/or Pivotal GemFire
+|[.small] SDG    |[.small] Spring Data for Apache Geode and/or Pivotal GemFire
 
-a| TBD    | To Be Determined
+|[.small] TBD    |[.small] To Be Determined
 |===
 
 [[overview-support-matrix]]
