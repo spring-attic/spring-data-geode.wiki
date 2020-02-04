@@ -80,7 +80,7 @@ WARNING: If a problem can be proven to be caused by _Spring_ bits (HINT: test(s)
 | 2.0.x | 2.0.14.RELEASE | https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Kay[Kay] | 5.0.x.RELEASE | https://github.com/spring-projects/spring-data-geode/blob/2.0.14.RELEASE/pom.xml#L25[1.2.1] | https://github.com/spring-projects/spring-data-gemfire/blob/2.0.14.RELEASE/pom.xml#L25[9.1.1]
 |===
 
-No version of _Spring Data for Pivotal GemFire_ (SDG) nor Pivotal GemFire itself is currently supported in the "_Historical Support Matrix_" shown above.  All SDG and Pivotal GemFire versions have reached their End-of-Life (EOL).  If you are using 1 of these product versions, you should upgrade immediately!  See the "_Official Support Matrix_" below.
+No versions of _Spring Data for Apache Geode and Pivotal GemFire_ (SDG) nor any versions of Apache Geode or Pivotal GemFire are currently supported in the "_Historical Support Matrix_" shown above.  All SDG, Apache Geode and Pivotal GemFire versions have reached their End-of-Life (EOL).  If you are using 1 of these product versions, you should upgrade immediately!  See the "_Official Support Matrix_" below.
 
 NOTE: _Spring Data for Pivotal GemFire_ (SDG) does not have a _Spring Data_ (SD) Release Train association/version prior to SDG 1.4 since SDG was not part of the SD Release Train in 1.0.x - 1.3.x.  It was a significant effort to incorporate SDG into the SD Release Train.  It also means that you will experience both guarantees as well as consequences of this association, which are explained further below.
 
