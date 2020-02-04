@@ -27,6 +27,7 @@ This overview provides a quick summary of the sections to follow starting with t
 After the "_Support Matrix_", you will find the "_Compatibility Matrix_".  Keep in mind that "_support_" and "_compatibility_" are not the same thing.
 
 ._Legend_
+[small]
 |===
 | Acronym | Definition
 
