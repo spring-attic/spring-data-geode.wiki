@@ -22,28 +22,28 @@ Please post questions on https://stackoverflow.com/questions/tagged/spring-data-
 [[overview]]
 = Overview
 
-This overview provides a quick summary of the sections to follow starting with the "_Support Matrix_".
+The overview provides a quick summary of the sections that follow starting with the "_Support Matrix_".
 
-After the "_Support Matrix_", you will find the "_Compatibility Matrix_".  Keep in mind that "_support_" and "_compatibility_" are not the same thing.
+After the "_Support Matrix_", you will find the "_Compatibility Matrix_".  Keep in mind that "_support_" and "_compatibility_" are not the same thing!
 
 ._Legend_
-[width=15%]
+[small]
 |===
 | Acronym | Definition
 
-| a.k.a. | Also Known As
+a| a.k.a. | Also Known As
 
-| ASAP   | As Soon As Possible
+a| ASAP   | As Soon As Possible
 
-| EOL    | End of Life
+a| EOL    | End of Life
 
-| IFF    | If and Only If
+a| IFF    | If and Only If
 
-| SD     | Spring Data
+a| SD     | Spring Data
 
-| SDG    | Spring Data for Apache Geode and/or Pivotal GemFire
+a| SDG    | Spring Data for Apache Geode and/or Pivotal GemFire
 
-| TBD    | To Be Determined
+a| TBD    | To Be Determined
 |===
 
 [[overview-support-matrix]]
