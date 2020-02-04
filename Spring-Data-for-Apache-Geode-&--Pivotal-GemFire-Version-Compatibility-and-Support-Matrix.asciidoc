@@ -123,7 +123,7 @@ For example, this is symbolized as `Lovelace-SR15` or `2.1.15.RELEASE`, which is
 
 .**_Spring Data for Pivotal GemFire Version Compatibility Matrix_**
 |===
-| SDG | GemFire 9.5.4 | GemFire 9.6.2 | GemFire 9.7.5 | GemFire 9.8.6 | GemFire 9.9.1
+| SDG | `9.5.4` | `9.6.2` | `9.7.5` | `9.8.6` | `9.9.1`
 
 | `2.1.15.RELEASE` 
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-geode%2F2.1.x&subject=Build[link=https://jenkins.spring.io/view/SpringData/job/spring-data-geode/job/2.1.x/] 
