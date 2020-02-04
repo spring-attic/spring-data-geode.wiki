@@ -58,7 +58,7 @@ All changes (missing features, minor enhancements, bug fixes, CVEs, etc) that ar
 
 IMPORTANT: Not all issues with Apache Geode or Pivotal GemFire in a _Spring_ context are _Spring_ issues.  In many cases, these issues can be reproduced with no _Spring_ bits present at all!  It is very important to distinguish where the root cause of a problem lies for the proper and most efficient resolution of your problem.
 
-WARNING: If the problem can be proven to be caused by _Spring_ bits (HINT: test(s)), then you must reproduce the problem using the latest patch version of SDG in your "_supported_" `major.minor` version.  For example, if you are using SDG Moore/2.2, then you must reproduce the problem with the latest patch version of SD Moore/2.2.  If `2.2.4.RELEASE` is the latest release of SDG Moore/2.2 and you are using less than `2.2.4.RELEASE` (e.g. `2.2.3.RELEASE`), then you must upgrade and test with the latest version before reporting your issue.
+WARNING: If the problem can be proven to be caused by _Spring_ bits (HINT: test(s)), then you must be able to reproduce the problem using the latest patch version of SDG in your "_supported_" `major.minor` version.  For example, if you are using SDG Moore/2.2, then you must be able to reproduce the problem with the latest patch version of SD Moore/2.2.  If `2.2.4.RELEASE` is the latest release of SDG Moore/2.2 and you are using less than `2.2.4.RELEASE` (e.g. `2.2.3.RELEASE`, or earlier), then you must upgrade and test with the latest version before reporting your issue.
 
 [[overview-support-matrix-historical]]
 ===== SDG Historical Support Matrix
