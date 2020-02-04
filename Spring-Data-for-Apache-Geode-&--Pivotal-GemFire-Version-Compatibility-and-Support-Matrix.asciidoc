@@ -40,7 +40,7 @@ After the "_Support Matrix_", you will find the "_Compatibility Matrix_".  Keep 
 
 This "_Support Matrix_" specifies the "**_supported_**" versions of _Spring Data_ for Apache Geode & Pivotal GemFire.
 
-By "_support_" we mean that SDG is "guaranteed" to work with the versions of Apache Geode & Pivotal GemFire declared in the "_Historical & Official Support Matrices_".  This "_guarantee_" does **not** apply to the "_Compatibility Matrix_".
+By "_support_" we mean that SDG is "_guaranteed_" to work with the versions of Apache Geode & Pivotal GemFire declared in the "_Historical & Official Support Matrices_".  This "_guarantee_" does **not** apply to the "_Compatibility Matrix_".
 
 If a feature is missing, a function is broken, a CVE is found, or if any behavior of Apache Geode or Pivotal GemFire in a _Spring_ context is not correct, then we will take steps to fix the issue until the problem is resolved, meaning either a fix as been made or a workaround is provided.  
 
