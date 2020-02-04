@@ -51,7 +51,7 @@ IMPORTANT: Not all issues with Apache Geode or Pivotal GemFire in a _Spring_ con
 IMPORTANT: If a problem is proven to be caused by _Spring_ (HINT: test(s)), then you must be able to reproduce the problem using the latest patch version of SDG in your "_supported_" `major.minor` version.  For example, if you are using SDG Moore/2.2, then you must be able to reproduce the problem with the latest patch version of SDG Moore/2.2.  If `2.2.4.RELEASE` is the latest release of SDG Moore/2.2 and you are using less than `2.2.4.RELEASE` (e.g. `2.2.3.RELEASE`, or earlier), then you must upgrade and test with the latest patch version before reporting your issue.
 
 [[overview-support-matrix-historical]]
-===== SDG Historical Support Matrix
+==== SDG Historical Support Matrix
 
 .**_Spring Data for Apache Geode & Pivotal GemFire Historical Support Matrix_**
 |===
@@ -87,7 +87,7 @@ NOTE: _Spring Data for Apache Geode & Pivotal GemFire_ (SDG) does not have a _Sp
 NOTE: _Spring Data for Apache Geode_ (SDG) was not "_officially supported_" by _Spring Data_ (SD) prior to SD Kay/2.0.  At, or around this time, when SD Kay/2.0 went GA (Oct 2017), Apache Geode was just about to become a Top-level Project (TLP) in the Apache Software Foundation (ASF).
 
 [[overview-support-matrix-official]]
-===== SDG Official Support Matrix
+==== SDG Official Support Matrix
 
 .**_Spring Data for Apache Geode & Pivotal GemFire Official Support Matrix_**
 |===
