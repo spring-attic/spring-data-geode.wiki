@@ -53,7 +53,7 @@ WARNING: If a problem can be proven to be caused by _Spring_ bits (HINT: test(s)
 [[overview-support-matrix-historical]]
 ===== SDG Historical Support Matrix
 
-.**_Spring Data (SD) for Pivotal GemFire (SDG) Historical Support Matrix_**
+.**_Spring Data for Apache Geode & Pivotal GemFire Historical Support Matrix_**
 |===
 | SDG | Latest | SD Release Train | Spring Framework | Apache Geode | Pivotal GemFire
 
