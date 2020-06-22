@@ -181,7 +181,7 @@ For example, this is symbolized as `Lovelace-SR15` or `2.1.15.RELEASE`, which is
 | NA 
 | NA
 | NA
-| image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-gemfire%2F2.3.x&subject=Build[https://jenkins.spring.io/job/spring-data-geode/job/2.3.x/] 
+| image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-geode%2F2.3.x&subject=Build[https://jenkins.spring.io/job/spring-data-geode/job/2.3.x/] 
 
 
 |===
