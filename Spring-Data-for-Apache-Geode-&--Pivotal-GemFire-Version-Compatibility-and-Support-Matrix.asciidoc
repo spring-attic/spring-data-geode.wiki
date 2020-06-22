@@ -105,7 +105,7 @@ NOTE: _Spring Data for Apache Geode_ (SDG) was not "_officially supported_" by _
 
 | 2.3.x | `2.3.1.RELEASE` | https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Neumann[Neumann] | ~May 2021 | 5.2.x.RELEASE | https://github.com/spring-projects/spring-data-geode/blob/2.3.1.RELEASE/spring-data-geode/pom.xml#L23[1.12.0] | https://github.com/spring-projects/spring-data-geode/blob/2.3.1.RELEASE/spring-data-gemfire/pom.xml#L22[9.10.1]
 
-| 2.3.x | `2.3.2.BUILD-SNAPSHOT` | https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Neumann[Neumann] | ~May 2021 | 5.2.x.RELEASE | https://github.com/spring-projects/spring-data-geode/blob/master/spring-data-geode/pom.xml#L23[1.12.0] | https://github.com/spring-projects/spring-data-geode/blob/master/spring-data-gemfire/pom.xml#L22[9.10.1]
+| 2.3.x | `2.3.2.BUILD-SNAPSHOT` | https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Neumann[Neumann] | ~May 2021 | 5.2.x.RELEASE | https://github.com/spring-projects/spring-data-geode/blob/2.3.x/spring-data-geode/pom.xml#L23[1.12.0] | https://github.com/spring-projects/spring-data-geode/blob/2.3.x/spring-data-gemfire/pom.xml#L22[9.10.1]
 |===
 
 WARNING: Apache Geode 1.6.x and Pivotal GemFire 9.5.x are no longer supported!  If you are using _Spring Data for Apache Geode or Pivotal GemFire_ (SDG) Lovelace/2.1.x, which are based on Apache Geode 1.6.0 and Pivotal GemFire 9.5.4 respectively, then we highly recommend you to upgrade to _Spring Data_ (SD) Moore using the latest SDG Moore/2.2.x version.  SDG Moore/2.2 is based on Apache Geode 1.9 and Pivotal GemFire 9.8, respectively.
