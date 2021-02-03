@@ -7,7 +7,7 @@ In general, the proper format to report a _GitHub Issue_ (e.g. bug report) on th
 
 Additionally, if you can provide any artifacts, including but not limited to: _[application] configuration metadata_, _logs_, (complete) _stack traces_, _thread dumps_, _[mock] data_, etc, that are relevant to the issue, especially analyzing, diagnosing or reproducing the issue, then this would be appreciated.
 
-In addition, software versions (e.g. SDG version, Apache Geode version) or any other 3rd-party (Java) libraries (and their versions) in play at the time the issue occurred are also essential to know when analyzing and debugging a problem. The best way to supply this information would be by providing a snippet of, or even the entire project Maven POM or Gradle build file. 
+In addition, affected software versions (e.g. SDG version, version of Apache Geode) or any other 3rd-party (Java) libraries (and their versions) in play at the time the issue occurred are also essential to know when analyzing and debugging a problem. The best way to supply this information would be by providing a snippet of, or even the entire project Maven POM or Gradle build file. 
 
 Furthermore, Java version (i.e. JRE) is important as well. Perhaps, even the OS version, etc.
 
