@@ -13,7 +13,7 @@ Furthermore, Java version (i.e. JRE) is important as well. Perhaps, even the OS 
 
 Ideally, if you can supply any tests that reproduce the issue, those are also highly appreciated and welcomed.
 
-In conclusion...
+_In conclusion..._
 
 Many problems vary greatly according to context (i.e. issue can be, and often are, environment/context-sensitive), software used, versions of those software and how the technology is used (i..e knowing the Use Case and how the technology has been applied) is all very helpful.
 
