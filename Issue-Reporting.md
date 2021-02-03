@@ -1,4 +1,4 @@
-In general, the proper format to report an Issue (e.g. "bug report") in GitHub should follow these guidelines:
+In general, the proper format to report a _GitHub Issue_ (e.g. bug report) on the **_Spring Data for Apache Geode_** (SDG) should follow these guidelines:
 
 1. Bug Description / Summary
 2. Steps to Reproduce
