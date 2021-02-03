@@ -15,7 +15,7 @@ Ideally, if you can supply any tests that reproduce the issue, those are also hi
 
 _In conclusion..._
 
-Many problems vary greatly according to context (i.e. issue can be, and often are, environment/context-sensitive), software used, versions of those software and how the technology is used (i..e knowing the Use Case and how the technology has been applied) is all very helpful.
+Many problems vary greatly according to context (i.e. issues can be, and often are, environment/context-sensitive), how the software is used (i..e knowing the application Use Case (UC), requirements, SLAs and how the technology has been applied, is helpful), versions of the affected software, and so on, is all relevant in correctly understanding the problem.
 
 Recreating the situation/problem is everything when it comes to properly triaging the issue in a timely manner and arriving at the right conclusion and desired outcome for all affected participants.
 
