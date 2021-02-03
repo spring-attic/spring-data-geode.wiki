@@ -17,6 +17,8 @@ _In conclusion..._
 
 Many problems vary greatly according to context (i.e. issues can be, and often are, environment/context-sensitive), how the software is used (i..e knowing the application Use Case (UC), requirements, SLAs and how the technology has been applied, is helpful), versions of the affected software, and so on, is all relevant in correctly understanding the problem.
 
-Recreating the situation/problem is everything when it comes to properly triaging the issue in a timely manner and arriving at the right conclusion and desired outcome for all affected participants.
+Being able to reliably recreate the problem is everything when it comes to properly triaging the issue in a timely manner and arriving at the right conclusion along with the desired outcome for all affected participants.
+
+You have our work (read, "testing") that we will make a best effort to make sure this issue will not happen again.
 
 Feedback on this process is welcomed.
